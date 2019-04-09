@@ -7,7 +7,7 @@ Check the content of the library here!
 This function can be used to apply a default value to the already created HighScore Struct. This is useful to avoid getting unknown types of values in the HighScore.
 **The default values are AAA for the Name and 0 for the Value.**
 
-You can simply to this by typing `createHighScore(nameOfHighScore);` .
+You can simply do this by typing `createHighScore(nameOfHighScore);` .
 
 ### Example Code:
 
