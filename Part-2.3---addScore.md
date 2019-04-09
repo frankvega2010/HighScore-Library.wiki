@@ -55,8 +55,6 @@ This function is used to add a new Score to the already created HighScore struct
 
 Part 2.2 - [createHighScore](https://github.com/frankvega2010/HighScore-Library/wiki/Part-2.2---createHighScore)
 
-Part 2.3 - addScore
+Part 2.3 - [addScore](https://github.com/frankvega2010/HighScore-Library/wiki/Part-2.3---addScore)
 
-Part 2.4 - getScoreName
-
-Part 2.5 - getScoreValue
+Part 2.4 - [getScoreName & getScoreValue](https://github.com/frankvega2010/HighScore-Library/wiki/Part-2.4--getScoreName-&-getScoreValue)
