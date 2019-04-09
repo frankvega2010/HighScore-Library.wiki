@@ -39,7 +39,7 @@ You can simply do this by typing `createHighScore(nameOfHighScore);` .
 
 ### Next Parts:
 
-Part 2.2 - createHighScore
+Part 2.2 - [createHighScore](https://github.com/frankvega2010/HighScore-Library/wiki/Part-2.2---createHighScore)
 
 Part 2.3 - addScore
 
