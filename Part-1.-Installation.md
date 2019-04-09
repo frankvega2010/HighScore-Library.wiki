@@ -7,7 +7,7 @@ Download the newest version of the library by going to the [Releases](https://gi
 
 ## Part 2 - Moving the Contents of the file into your project directory
 
-Once you have downloaded the .zip file, extract the contents of the file in your project directory ( e.g C:/MyProject/lib/).
+Once you have downloaded the .zip file called "HighScoreLibrary-vX.X.zip", extract the contents of the file in your project directory ( e.g C:/MyProject/lib/).
 The .zip includes both the Debug and Release version of the library as well as the Include file.
 
 ## Part 3 - Configure your project's settings to add HighScore-Library into your program/s
