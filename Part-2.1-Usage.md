@@ -35,12 +35,10 @@ It also comes with 4 basic but useful functions, these are:
 
 We will look at each one of these functions in the next pages:
 
-Part 2.2 - createHighScore
+Part 2.2 - [createHighScore](https://github.com/frankvega2010/HighScore-Library/wiki/Part-2.2---createHighScore)
 
-Part 2.3 - addScore
+Part 2.3 - [addScore](https://github.com/frankvega2010/HighScore-Library/wiki/Part-2.3---addScore)
 
-Part 2.4 - getScoreName
-
-Part 2.5 - getScoreValue
+Part 2.4 - [getScoreName & getScoreValue](https://github.com/frankvega2010/HighScore-Library/wiki/Part-2.4--getScoreName-&-getScoreValue)
 
 See you next time!
