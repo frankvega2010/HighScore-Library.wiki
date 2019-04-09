@@ -23,4 +23,5 @@ For the sake of better reading, the **debug version** of the library has "-d" at
 ## Part 4 - End!
 If you set up everything correctly, you will be able to use and compile your program using the library!
 
-If you want to know everything about the usage of the Library, go to the Usage page of this wiki.
+If you want to know everything about the usage of the Library, go to the [Usage](https://github.com/frankvega2010/HighScore-Library/wiki/Part-2.1-Usage)
+ page of this wiki.
