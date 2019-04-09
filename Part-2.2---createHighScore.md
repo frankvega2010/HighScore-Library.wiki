@@ -41,8 +41,6 @@ You can simply do this by typing `createHighScore(nameOfHighScore);` .
 
 Part 2.2 - [createHighScore](https://github.com/frankvega2010/HighScore-Library/wiki/Part-2.2---createHighScore)
 
-Part 2.3 - addScore
+Part 2.3 - [addScore](https://github.com/frankvega2010/HighScore-Library/wiki/Part-2.3---addScore)
 
-Part 2.4 - getScoreName
-
-Part 2.5 - getScoreValue
+Part 2.4 - [getScoreName & getScoreValue](https://github.com/frankvega2010/HighScore-Library/wiki/Part-2.4--getScoreName-&-getScoreValue)
